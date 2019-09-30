@@ -1,4 +1,4 @@
-# EC3883-G2-SD2019
+# EC3883-G02-SD2019
 Proyectos realizados para la materia EC3883: Laboratorio de Proyectos 3.
 
 **Grupo 2:**
