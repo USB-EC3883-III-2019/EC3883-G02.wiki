@@ -42,4 +42,4 @@ Se comprueba con 5 medidas mas para hacer algún ajuste pertinente.
 
 ![Código DEMOQE128](https://github.com/mhurtado12/EC3883-G02/blob/master/docs/Diagrama%20general%20programa%20demoque.png?raw=true)
 
-**Figura 4:** Diagrama General DEMOQE128.
+**Figura 5:** Diagrama General DEMOQE128.
