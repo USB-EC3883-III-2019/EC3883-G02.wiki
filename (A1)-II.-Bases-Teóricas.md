@@ -1,0 +1,45 @@
+
+## I. Motor "Paso a Paso"
+
+Es un dispositivo electromecánico que traduce una combinación de impulsos eléctricos a desplazamientos angulares. A continuación se muestra una imagen con el motor que se empleará, y los sensores colocados sobre este: 
+
+![Motor Paso a Paso](https://github.com/mhurtado12/EC3883-G02/blob/master/docs/visual%20del%20solindar.png?raw=true)
+
+**Figura 1:** Motor Paso a Paso.
+
+Por otra parte, el diagrama eléctrico del dispositivo lo tenemos a continuación:
+
+![Diagrama Eléctrico](https://github.com/mhurtado12/EC3883-G02/blob/master/docs/stepper_unipolar.png?raw=true)
+
+**Figura 2:** Diagrama Eléctrico.
+
+Finalmente, la tabla de las posibles entradas de control para el motor sería:
+
+![Tabla de Entradas](https://github.com/mhurtado12/EC3883-G02/blob/master/docs/stepper_secuencia.png?raw=true)
+
+**Figura 3:** Tabla de Entradas.
+
+## II. Sensor Ultrasonido
+
+Es un sensor que mide distancia a través de la emisión de una onda ultrasónica, y la recepción de la onda reflejada. A continuación se presentan dos diagramas de funcionamiento:
+
+![Funcionamiento del Sensor Ultrasónico](http://www.techmake.com/media/wysiwyg/Tutoriales/HC-SR04/comofunciona.png)
+
+**Figura 4:** Funcionamiento del Sensor Ultrasónico.
+
+![Tiempos del Sensor Ultrasónico](http://www.superrobotica.com/Images/s320110c.GIF)
+
+**Figura 5:** Periodo del Sensor Ultrasónico.
+
+
+## III. Sensor Infrarrojo
+
+Es un dispositivo optoelectrónico capaz de medir la radiación electromagnética infrarroja de los cuerpos en su campo de visión. A continuación, se presentan dos diagramas de fucionamiento:
+
+![Curva del Sensor Infrarrojo](http://zuff.info/images/GP2D12OutputPattern.gif)
+
+**Figura 6:** Curva del Sensor Infrarrojo.
+
+![Tiempos del Sensor Infrarrojo](http://zuff.info/images/GP2D12FromDataSheet.jpg)
+
+**Figura 7:** Tiempos del Sensor Infrarrojo.
