@@ -34,7 +34,7 @@
  
 ## II.	Propuesta: 
 
-   A través de un motor _stepper _ que girará en un ángulo mayor o igual a 180º, con los sensores colocados sobre este para tomar la medida mientras este gira. Luego de esto, estos datos se procesarán por el _DEMOQE128_ y se enviarán por comunicación serial (siguiendo un protocolo para organizar los bits de la información), para ser interpretados y graficados. A continuación se presenta un diagrama del funcionamiento general del proyecto:
+   A través de un motor _stepper _ que girará en un ángulo mayor o igual a 180º y menor o igual a 270°, esto debido a la restricción mecánica de los cables que alimentan el sistema, con los sensores colocados sobre este motor para tomar la medida mientras gira. Luego de esto, estos datos se procesarán por el _DEMOQE128_ y se enviarán por comunicación serial (siguiendo un protocolo para organizar los bits de la información), para ser interpretados y graficados. A continuación se presenta un diagrama del funcionamiento general del proyecto:
 
 ![Diagrama General](https://github.com/mhurtado12/EC3883-G02/blob/master/docs/Diagrama%20de%20bloques%20general.png?raw=true)
 
