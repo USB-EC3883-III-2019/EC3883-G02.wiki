@@ -7,6 +7,8 @@ Es un dispositivo electromecánico que traduce una combinación de impulsos elé
 
 **Figura 1:** Motor Paso a Paso.
 
+El motor a utilizar en este proyecto es un motor unipolar, este tipo de motor cuenta con bobinas parees con un punto medio del cual están conectados los cables que se utilizan para gobernar el motor, estos se conectan a la fuente de alimentación normalmente, mientras que los extremos de las bobinas se conectan a tierra para cerrar el circuito en cada paso, dependiendo del tipo de motor las bobinas pueden ser independientes o no.
+
 Por otra parte, el diagrama eléctrico del dispositivo lo tenemos a continuación:
 
 ![Diagrama Eléctrico](https://github.com/mhurtado12/EC3883-G02/blob/master/docs/stepper_unipolar.png?raw=true)
@@ -26,6 +28,7 @@ Es un sensor que mide distancia a través de la emisión de una onda ultrasónic
 ![Funcionamiento del Sensor Ultrasónico](http://www.techmake.com/media/wysiwyg/Tutoriales/HC-SR04/comofunciona.png)
 
 **Figura 4:** Funcionamiento del Sensor Ultrasónico.
+
 
 ![Tiempos del Sensor Ultrasónico](http://www.superrobotica.com/Images/s320110c.GIF)
 
