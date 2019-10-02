@@ -24,7 +24,11 @@
 
 **Figura 3:** Diagrama de Medición del Sensor Infrarrojo.
 
-Por el _datasheet _del fabricante, sabemos que el sensor tiene una curva potencial de la forma L=a x^b donde L es la distancia leída y X el valor de voltaje entregado por el sensor. Con tomar 2 valores de x con su correspondencia en L respectivamente se pueden despejar los valores de las constantes a y b mediante un sistema de ecuaciones.
+Por el _datasheet _del fabricante, sabemos que el sensor tiene una curva potencial de la forma:
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/sharp_ecuacion.png)
+
+donde D es la distancia leída y X el valor de voltaje entregado por el sensor. Con tomar 2 valores de X con su correspondencia en D respectivamente se pueden despejar los valores de las constantes a y b mediante un sistema de ecuaciones.
 
 Se comprueba con 5 medidas mas para hacer algún ajuste pertinente.
 
