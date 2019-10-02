@@ -32,8 +32,9 @@ Es un sensor que mide distancia a través de la emisión de una onda ultrasónic
 
 ![Tiempos del Sensor Ultrasónico](http://www.superrobotica.com/Images/s320110c.GIF)
 
-**Figura 5:** Periodo del Sensor Ultrasónico.
+**Figura 5:** Diagrama de tiempos del Sensor Ultrasónico.
 
+Este sensor funciona de la siguiente manera, se conecta al pin de trigger un pulso de mínimo 10useg y el sensor emite una onda acusica de 8 ciclos a 40KHz, a cuando la onda rebota en una superficie y regresa al receptor, el pin echo emite un pulso de un ancho proporcional a la distancia medida, si el pulso resultante es de 36ms el objeto esta fuera de rango.
 
 ## III. Sensor Infrarrojo
 
