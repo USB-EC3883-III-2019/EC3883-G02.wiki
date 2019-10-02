@@ -44,8 +44,6 @@ Es un dispositivo optoelectrónico capaz de medir la radiación electromagnétic
 
 **Figura 6:** Curva del Sensor Infrarrojo.
 
-En la hoja de caracteristicas del fabricante del sensor sharp se indica que la curva caracteristica es exponencial, de esta manera 
-
 ![Tiempos del Sensor Infrarrojo](http://zuff.info/images/GP2D12FromDataSheet.jpg)
 
 **Figura 7:** Tiempos del Sensor Infrarrojo.
