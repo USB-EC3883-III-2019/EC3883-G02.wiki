@@ -1,10 +1,6 @@
 ## I.	Funcionamiento general del Sonar
 
-El motor, que realiza un total de 64 medios-pasos, permite cubrir un ángulo de 220º. Sobre este se encuentra ubicado el sensor de ultrasonido, el cual mide distancias a través de la emisión de una onda ultrasónica, y la recepción de la onda reflejada. A continuación se presentan dos diagramas de funcionamiento.
-
-![Funcionamiento del Sensor Ultrasónico](http://www.techmake.com/media/wysiwyg/Tutoriales/HC-SR04/comofunciona.png)
-
-**Figura 1:** Funcionamiento del Sensor Ultrasónico.
+El motor, que realiza un total de 64 medios-pasos, permite cubrir un ángulo de 220º. Sobre este se encuentra ubicado el sensor de ultrasonido, el cual mide distancias a través de la emisión de una onda ultrasónica, y la recepción de la onda reflejada. 
 
 Este sensor funciona de la siguiente manera, se conecta al pin de trigger un pulso de mínimo 10useg y el sensor emite una onda acusica de 8 ciclos a 40KHz, a cuando la onda rebota en una superficie y regresa al receptor, el pin echo emite un pulso de un ancho proporcional a la distancia medida, si el pulso resultante es de 36ms el objeto esta fuera de rango.
 
