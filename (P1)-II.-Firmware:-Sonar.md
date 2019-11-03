@@ -28,23 +28,12 @@ La figura siguiente muestra el código del capture que funciona de la siguiente 
 
 En la figura siguiente se muestra el diagrama de flujo del funcionamiento de la interrupción cada vez que se ejecuta.
 
-![Interrupción del Capture](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/codewarrior/capture_interrupcion.PNG?raw=true)
+![Diagrama de la Interrupción del Capture](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/diagramas%20proyecto%201/diagrama%20funcionamiento%20capture.png)
 
-**Figura 4:** Interrupción del Capture.
+**Figura 5:** Diagrama de la interrupción del Capture.
 
-En la figura siguiente se muestra el diagrama de flujo del funcionamiento de la interrupcion cada vez que se ejecuta.
+El diagrama siguiente muestra el proceso de medición de distancia:
 
+![Diagrama de la medición de distancia](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/diagramas%20proyecto%201/diagrama%20funcionamiento%20completo.png)
 
-
-
-## III. Sensor Infrarrojo
-
-Es un dispositivo optoelectrónico capaz de medir la radiación electromagnética infrarroja de los cuerpos en su campo de visión. A continuación, se presentan dos diagramas de fucionamiento:
-
-![Curva del Sensor Infrarrojo](http://zuff.info/images/GP2D12OutputPattern.gif)
-
-**Figura 6:** Curva del Sensor Infrarrojo.
-
-![Tiempos del Sensor Infrarrojo](http://zuff.info/images/GP2D12FromDataSheet.jpg)
-
-**Figura 7:** Tiempos del Sensor Infrarrojo.
+**Figura 6:** Diagrama de la medición de distancia
