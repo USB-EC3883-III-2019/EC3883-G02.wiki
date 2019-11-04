@@ -54,3 +54,7 @@ Al graficar ambas mediciones con el filtro activo, y la fusión de ambas; obtene
 
 La gráfica de todas las opciones encendidas se realizó con distintos tipos de objetos, para obtener diferentes casos en el mismo barrido del motor paso a paso. En la figura anterior se evidencia que para ciertos objetos, ambas mediciones concuerdan con la distancia a estos; mientras que en otros casos, estas difieren en gran medida, por lo que la fusión se encuentra en algún punto entre estas, ofreciendo una distancia aproximada al objeto.
 
+## II. Conclusiones
+
+La discrepancia entre ambos sensores permite cuestionarse con mayor cuidado en qué caso es mejor usar qué sensor. Existen aplicaciones para las que un sensor infrarrojo no es de ninguna utilidad, y viceversa. Además, es importante tomar en cuenta el rango de apertura que ofrece cada uno, dado que esta diferencia implica que (por ejemplo), las esquinas son mejor detectadas por los sensores infrarrojos. Por otra parte, los sensores de ultrasonido ofrecen una mejor sensibilidad.
+
