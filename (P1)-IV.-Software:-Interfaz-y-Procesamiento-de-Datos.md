@@ -42,7 +42,11 @@ El proceso general para graficar las distancias medidas por el sonar y el lidar 
 
 La adquisición de los datos se realiza con la función _"void serialEvent(){}"_ la cual funciona como una interrupción que se activa cada vez que entra un byte por el puerto serial.
 
-En el arreglo de los datos, además de determinar el valor que entra por serial, se determina la distancia que dicho valor implica. Esto se determina gracias a que se realizó una caracterización de la curva de cada sensor. 
+En el arreglo de los datos, además de determinar el valor que entra por serial, se determina la distancia que dicho valor implica. Esto se determina gracias a que se realizó una caracterización de la curva de cada sensor, con las formulas siendo en el caso del sonar, y del lidar respectivamente:
+
+`dsonar[i] = 0.517*sonar[i]+2.34;`
+
+`dlidar[i] = 73.5*exp(-0.0011*lidar[i]);`
 
 Luego de esto, el programa verifica que botón se encuentra activo (si el sonar, el lidar, o la fusión de ambos), e independientemente de cuál lo está, entra en el _filtrar()_.
 
@@ -65,3 +69,7 @@ Donde la tercera varianza se calcula de la siguiente manera:
 ![Formula para la tercera varianza](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/formula%20de%20la%20varianza%203.png)
 
 **Figura 6:** Fórmula para la tercera varianza.
+
+De manera que la fórmula empleada en el código es:
+
+`dffus = 6690.57603 * ((0.000074403264 * dfsonar)+(0.000075060697*dflidar));`
