@@ -26,8 +26,25 @@ Esta nuevamente se repite cuantas veces sea necesario. Finalmente, se hace el ll
  
  ` botnuevo(310, 580, 60, 25, "Sonar");`
 
-Esta función consiste únicamente en formar las figuras correspondientes a los botones. Para que estos funcionaran, se creó la función _boolean boton{}_, y se empleó el _void mousePressed{}_ para obtener una variable que cambie de valor dependiendo de dónde se "presionó" el _mouse_. A continuación, se muestra el código correspondiente:
+Esta función consiste únicamente en formar las figuras correspondientes a los botones. Para que estos funcionaran, se creó la función _boolean boton(){}_, y se empleó el _void mousePressed(){}_ para obtener una variable que cambie de valor dependiendo de dónde se "presionó" el _mouse_. A continuación, se muestra el código correspondiente:
 
 ![Código para los botones](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/botones%20processing.png)
 
 **Figura 2:** Código para los botones.
+
+## II.	Proceso empleado para graficar
+
+El proceso general para graficar las distancias medidas por el sonar y el lidar es el siguiente: 
+
+![Proceso para graficar](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/diagrama%20de%20graficar.png)
+
+**Figura 3:** Proceso para graficar.
+
+La adquisición de los datos se realiza con la función _"void serialEvent(){}"_ la cual funciona como una interrupción que se activa cada vez que entra un byte por el puerto serial.
+
+En el arreglo de los datos, además de determinar el valor que entra por serial, se determina la distancia que dicho valor implica. Esto se determina gracias a que se realizó una caracterización de la curva de cada sensor. 
+
+Luego de esto, el programa verifica que botón se encuentra activo (si el sonar, el lidar, o la fusión de ambos), e independientemente de cuál lo está, entra en el _filtro()_.
+
+Una vez en la función "filtro", se verifica si este se encuentra activo o no. Si no lo está, guarda un valor del vector de muestras tomado en el arreglo en una variable que más tarde se graficará; y si lo está, se realiza un promedio sencillo, sumando los valores presentes en el vector de muestras, y dividiéndolo entre el número de muestras.
+
