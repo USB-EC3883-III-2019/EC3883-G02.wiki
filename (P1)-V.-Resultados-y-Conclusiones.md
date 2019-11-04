@@ -58,3 +58,8 @@ La gráfica de todas las opciones encendidas se realizó con distintos tipos de 
 
 La discrepancia entre ambos sensores permite cuestionarse con mayor cuidado en qué caso es mejor usar qué sensor. Existen aplicaciones para las que un sensor infrarrojo no es de ninguna utilidad, y viceversa. Además, es importante tomar en cuenta el rango de apertura que ofrece cada uno, dado que esta diferencia implica que (por ejemplo), las esquinas son mejor detectadas por los sensores infrarrojos. Por otra parte, los sensores de ultrasonido ofrecen una mejor sensibilidad.
 
+Ambos sensores se desempeñaron de manera aceptable (considerando el tiempo que ambos llevan de uso), con el sensor ultrasónico siendo en general más estable. Y a pesar que el motor presentaba considerables vibraciones, estas no parecían influir en las medidas tomadas por los sensores.
+
+El DEMOQE funcionó perfectamente para la aplicación, permitiendo una lectura rápida y precisa de los canales conectados. 
+
+En general, fue un proyecto interesante que sirvió como aprendizaje considerable en el manejo de sensores, las lecturas que se pueden esperar de estos, y las discrepancias que pueden presentar basándose en distintos factores que alteran la medida.
