@@ -54,3 +54,5 @@ Debe contar un un modo Maestro y un modo Esclavo, en estos:
 ![Diagrama General](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/2da%20parte/Torres.png)
 
 _*Figura 1.*_ Diagrama general de las torres y sus zonas.
+
+  En el ejemplo anterior, la zona por la que envía el maestro es la zona 3, el primer esclavo recibe en la zona 5, y manda en la zona 4, y el último recibe en la zona 1 y envía en la zona 3.
