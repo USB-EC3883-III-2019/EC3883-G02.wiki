@@ -45,6 +45,20 @@ La interfaz gráfica se actualiza cada vez que recibe la información requerida,
 
 **Figura 7:** Diagrama del funcionamiento general.
 
+## IV.  Comunicación con el Microcontrolador
 
+   La trama que se envía desde Processing hasta el microcontrolador es la siguiente:
+
+![Comuncación con Microprocesador](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/Torre%20-%20Interfaz/8.png)
+
+**Figura 8:** Comunicación con Microprocesador.
+
+   Mientras la trama que envía el microcontrolador por infrarrojo es la siguiente:
+
+![Comuncación con Microprocesador](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/Torre%20-%20Interfaz/9.png)
+
+**Figura 9:** Comunicación por Infrarrojo.
+
+   Como se puede observar, la trama que se envía por Processing incluye un aviso al micro que le indica a este el modo en que se encuentra, y además, se le indica en caso de ser maestro, la posición a la que se debe mover este para comenzar a enviar el mensaje.
 
 
