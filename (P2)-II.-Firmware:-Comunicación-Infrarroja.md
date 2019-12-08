@@ -1,0 +1,1 @@
+![Lectura IR](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/2da%20parte/resultados/Lectura%20IR.jpeg)
