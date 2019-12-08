@@ -26,7 +26,7 @@ La interfaz gráfica se actualiza cada vez que recibe la información requerida,
 
 ![Información Escogida](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/Torre%20-%20Interfaz/6.png)
 
-**Figura 5:** Información escogida, y espera de mensaje recibido.
+**Figura 6:** Información escogida, y espera de mensaje recibido.
 
 
 ## II.  Interfaz gráfica: Modo Esclavo
@@ -35,4 +35,16 @@ La interfaz gráfica se actualiza cada vez que recibe la información requerida,
 
 ![Escuchando](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/Torre%20-%20Interfaz/7.png)
 
-**Figura 5:** Modo esclavo escuchando.
+**Figura 7:** Modo esclavo escuchando.
+
+## III.  Funcionamiento general
+
+   Un diagrama que explica el funcionamiento general del programa es el siguiente:
+
+![Funcionamiento general](https://github.com/USB-EC3883-III-2019/EC3883-G02/blob/master/docs/2da%20parte/maquina%20de%20estados%20torres.png)
+
+**Figura 7:** Diagrama del funcionamiento general.
+
+
+
+
