@@ -6,7 +6,7 @@
 
 **Figura 1:** Máquina de estados del programa.
     
-    En el diagrama, se observa que se realizó la lectura y el envío del mensaje en instancias separadas, debido a que se presentaban problemas por el eco debido a la naturaleza de este tipo de comunicación.
+   En el diagrama, se observa que se realizó la lectura y el envío del mensaje en instancias separadas, debido a que se presentaban problemas por el eco debido a la naturaleza de este tipo de comunicación.
 
 
 ## II.	Funcionamiento de la comunicación infrarroja
@@ -17,4 +17,4 @@
 
 **Figura 2:** Lectura IR.
     
-    En el diagrama, se observa que una vez que se encuentra el buffer lleno, se guardan los bytes y se comparan con distintas condiciones que permiten reducir las probabilidades de recibir el byte equivocado en aproximadamente el 50%. Estas condiciones toman en cuenta el valor mínimo que puede tomar cada byte, y el valor máximo.
+   En el diagrama, se observa que una vez que se encuentra el buffer lleno, se guardan los bytes y se comparan con distintas condiciones que permiten reducir las probabilidades de recibir el byte equivocado en aproximadamente el 50%. Estas condiciones toman en cuenta el valor mínimo que puede tomar cada byte, y el valor máximo.
